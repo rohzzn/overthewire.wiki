@@ -1,4 +1,3 @@
-Welcome to the OverTheWire_Bandit wiki!
 ## Contents
 * [Level 0](#level-0)
 * [Level 0 - Level 1](#level-0---level-1)
