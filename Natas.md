@@ -21,4 +21,4 @@ URL:     http://natas1.natas.labs.overthewire.org
 Username: natas1
 Password: gtVrDuiDfck831PqWsLEZy5gyDz1clto 
 ```
-![image](https://user-images.githubusercontent.com/47408756/130349096-f7c00ae9-ebf9-4467-95d7-b02c0762d90a.png)
+![image](https://user-images.githubusercontent.com/47408756/130349153-c1d2e687-3cfc-40f0-9241-99ec9c4499f7.png)
