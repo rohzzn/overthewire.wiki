@@ -22,3 +22,11 @@ Username: natas1
 Password: gtVrDuiDfck831PqWsLEZy5gyDz1clto 
 ```
 ![image](https://user-images.githubusercontent.com/47408756/130349153-c1d2e687-3cfc-40f0-9241-99ec9c4499f7.png)
+
+## Level 1 → Level 2
+
+URL:      http://natas2.natas.labs.overthewire.org
+```
+Username: natas2
+Password: ZluruAthQk7Q2MqmDeTiUij2ZvWy2mBi
+```
