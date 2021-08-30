@@ -14,7 +14,7 @@ Password: natas0
 ```
 ![image](https://user-images.githubusercontent.com/47408756/130347751-c7feabb4-4255-4a07-91a8-21775ee4d488.png)
 
-## Level 0 → Level 1
+## Level 0 - Level 1
 
 URL:     http://natas1.natas.labs.overthewire.org
 ```
@@ -23,7 +23,7 @@ Password: gtVrDuiDfck831PqWsLEZy5gyDz1clto
 ```
 ![image](https://user-images.githubusercontent.com/47408756/130349153-c1d2e687-3cfc-40f0-9241-99ec9c4499f7.png)
 
-## Level 1 → Level 2
+## Level 1 - Level 2
 
 URL:      http://natas2.natas.labs.overthewire.org
 ```
@@ -33,7 +33,7 @@ Password: ZluruAthQk7Q2MqmDeTiUij2ZvWy2mBi
 ![image](https://user-images.githubusercontent.com/47408756/131376881-30f8c369-5a01-4bdf-bfb8-b2582e104e6c.png)
 ![image](https://user-images.githubusercontent.com/47408756/131377033-9bf35e96-cad6-44b6-ad1e-2fb9503e1069.png)
 
-## Level 2 → Level 3
+## Level 2 - Level 3
 
 URL:      http://natas3.natas.labs.overthewire.org
 ```
