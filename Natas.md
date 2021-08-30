@@ -30,3 +30,4 @@ URL:      http://natas2.natas.labs.overthewire.org
 Username: natas2
 Password: ZluruAthQk7Q2MqmDeTiUij2ZvWy2mBi
 ```
+![image](https://user-images.githubusercontent.com/47408756/131376881-30f8c369-5a01-4bdf-bfb8-b2582e104e6c.png)
