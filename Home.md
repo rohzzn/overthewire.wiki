@@ -1,6 +1,6 @@
 Welcome to the OverTheWire!
 
-[Bandit](https://github.com/Calatop/OverTheWire/wiki/Bandit)
+[Bandit](https://github.com/rohzzn/OverTheWire/wiki/Bandit)
 <br>
-[Natas](https://github.com/Calatop/OverTheWire/wiki/Natas)
+[Natas](https://github.com/rohzzn/OverTheWire/wiki/Natas)
 <br>
